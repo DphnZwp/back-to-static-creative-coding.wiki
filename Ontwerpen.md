@@ -4,6 +4,8 @@
 ## Bekeken welke font keuzes ik het leukste vond
 ![Fonts](https://user-images.githubusercontent.com/69635977/214038225-f7656bed-9994-414b-a555-1fe60eba69d5.png)
 
+
+
 ## Figma ontwerpen bubblegum
 ### Eerste keuze
 ![Eerste keuze](https://user-images.githubusercontent.com/69635977/214038429-5f7d1d6c-20df-4fab-9e57-2309d6cf2ee1.png)
