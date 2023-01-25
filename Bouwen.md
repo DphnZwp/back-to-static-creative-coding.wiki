@@ -4,6 +4,16 @@ De code maakt een animatie van "bubblegum"-cirkels die bewegen als reactie op he
 De code maakt een object met de naam "position" met eigenschappen x en y ingesteld op 0.
 Vervolgens wordt een functie "move" gemaakt die een gebeurtenis (e) als argument neemt. De functie werkt het object position bij door de eigenschap x in te stellen op de clientX-waarde van de gebeurtenis gedeeld door 6 en de eigenschap y op de clientY-waarde van de gebeurtenis gedeeld door 6.
 
+### Voorbeeld
+```svelte
+<script>
+  let position = { x: 0, y: 0 };
+  const move = (e) => {
+    position = { x: e.clientX/6, y: e.clientY/6 };
+  };
+</script>
+```
+
 De code bevat dan een SVG (Scalable Vector Graphics) die verschillende cirkels weergeeft met verschillende eigenschappen zoals vulkleur, lijnkleur en lijnbreedte. De positie van de cirkels wordt bepaald door het position-object, dat wordt doorgegeven als de waarde voor de eigenschap "transform" in het stijlattribuut.
 
 ### Voorbeeld
