@@ -61,3 +61,10 @@ De code bevat dan een SVG (Scalable Vector Graphics) die verschillende cirkels w
 ```
 
 Aan het "main" -element is een event listener toegevoegd die luistert naar mousemove-gebeurtenissen en de verplaatsingsfunctie aanroept wanneer deze er een detecteert. Dit betekent dat wanneer de gebruiker zijn muis beweegt, het positieobject wordt bijgewerkt en de cirkels in de SVG worden vertaald naar nieuwe posities op basis van de nieuwe x- en y-waarden van het positieobject.
+
+### Voorbeeld
+```svelte
+<main on:mousemove={move}>
+  CONTENT
+</main>
+```
